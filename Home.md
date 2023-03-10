@@ -32,4 +32,4 @@ Je gaat naar deze pagina wanneer er op een boek wordt geklikt:
 <img width="485" alt="image" src="https://user-images.githubusercontent.com/34092733/224320250-7b2236a4-ed40-44a1-85b7-c0373fe709e8.png">
 
 
-Ook wil ik activiteiten laten zien die horen bij het boek waar je op hebt geklikt.
+Ook wil ik activiteiten laten zien die horen bij het boek waar je op hebt geklikt, alleen moet ik nog even kijken waar ik die activiteiten ga laten zien.
