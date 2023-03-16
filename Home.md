@@ -33,3 +33,21 @@ Je gaat naar deze pagina wanneer er op een boek wordt geklikt:
 
 
 Ook wil ik activiteiten laten zien die horen bij het boek waar je op hebt geklikt, alleen moet ik nog even kijken waar ik die activiteiten ga laten zien.
+
+# Bouwen
+
+Ik heb geprobeerd een boekenoverzicht te maken met EJS wat wel is gelukt. Alleen is het mij niet gelukt om de data op een verwezen website te laten zien van 1 specifiek boek.
+
+Dit is hoe mijn website er nu uit ziet:
+
+<img width="1440" alt="image" src="https://user-images.githubusercontent.com/34092733/225765964-6b6a8d40-91ea-484b-851f-85d63830b032.png">
+
+Hiermee laat ik 20 boeken uit de API zien:
+
+<img width="424" alt="image" src="https://user-images.githubusercontent.com/34092733/225766779-f0dfa08a-d090-424f-9999-291f39bfff4f.png">
+
+In de Href stop ik het isbn nummer van het boek om zo alleen info van die boek op te halen wanneer je doorklikt. Alleen dit doet het bij mij nog niet. 
+
+Ik heb me code gerefactored en zo de url bovenaan de JS file gedefinieerd:
+
+<img width="595" alt="image" src="https://user-images.githubusercontent.com/34092733/225767026-fa996074-22cc-49d3-951f-08e45f2f8a6e.png">
