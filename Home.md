@@ -4,6 +4,11 @@ Welcome to the server-side-rendering wiki!
 
 Ik ben bij de OBA gebleven als opdrachtgever. En koos ik de USER STORY #20: Als OBA lid wil ik na het zoeken details van een boek kunnen bekijken, om te beoordelen of ik het boek wil lezen. 
 
+Dit is het miro bord met alle user storys:
+
+<img width="678" alt="image" src="https://user-images.githubusercontent.com/34092733/229354770-8dc59baf-c241-42e9-9e9c-501a5bb38849.png">
+
+
 Ik heb in de DOD gekeken om te kijken wat ik allemaal af moest hebben om klaar te zijn.
 
 Dit zijn de punten waar je dus op moet letten bij het maken van deze opdracht:
