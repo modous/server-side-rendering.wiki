@@ -51,8 +51,39 @@ Hiermee laat ik 20 boeken uit de API zien:
 
 <img width="424" alt="image" src="https://user-images.githubusercontent.com/34092733/225766779-f0dfa08a-d090-424f-9999-291f39bfff4f.png">
 
-In de Href stop ik het isbn nummer van het boek om zo alleen info van die boek op te halen wanneer je doorklikt. Alleen dit doet het bij mij nog niet. 
+In de Href stop ik het isbn nummer van het boek om zo alleen info van die boek op te halen wanneer je doorklikt. 
+
 
 Ik heb me code gerefactored en zo de url bovenaan de JS file gedefinieerd:
 
 <img width="595" alt="image" src="https://user-images.githubusercontent.com/34092733/225767026-fa996074-22cc-49d3-951f-08e45f2f8a6e.png">
+
+Hier laat ik data uit de api zien voor dat bepaalde boek dat ik heb aangeklikt:
+
+<img width="709" alt="image" src="https://user-images.githubusercontent.com/34092733/229355339-a781c1bb-cee7-48ad-a89b-e82ecb9bc97a.png">
+
+Dit is hoe de detailpagina er uit ziet:
+
+<img width="1104" alt="image" src="https://user-images.githubusercontent.com/34092733/229355370-6605afa2-1657-4a58-95d5-415c657d5490.png">
+
+
+# Integreren
+Ik heb mijn website succesvol kunnen uploaden op Cyclic.
+
+# Testen
+Ik heb een met Lighthouse een test uitgevoerd op accesibility en performance. Dit is uit de test gekomen:
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/34092733/229355522-f780e29c-774a-450c-aeef-11fbfc6f9b8e.png">
+
+
+## performance
+Dit zijn de statistieken die ik terug kreeg van de performance van mijn website:
+
+<img width="558" alt="image" src="https://user-images.githubusercontent.com/34092733/229355615-cbc612a6-1273-4f99-9ed2-96ef5d4e3bee.png">
+
+
+## accesibility
+Dit is wat ik terug kreeg over de accesibility van mijn website:
+
+<img width="560" alt="image" src="https://user-images.githubusercontent.com/34092733/229355681-e770444f-e5b2-44d0-9ee0-7b83ef744cd4.png">
+
